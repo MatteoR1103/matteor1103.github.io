@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Selected robotics projects by Matteo Rubini, MSc Robotics, Systems and Control at ETH Zürich.">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#ffffff">
+  <title>Matteo Rubini</title>
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script src="media.js" defer></script>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Matteo Rubini</h1>
+      <p class="affiliation">MSc Robotics, Systems and Control · ETH Zürich</p>
+      <p>I earned my BSc in Automation Engineering at the University of Bologna (110/110 cum laude). I’m interested in dexterous manipulation, learning from demonstrations and world models for robot control.</p>
+      <nav aria-label="Profile links">
+        <a href="https://github.com/MatteoR1103">GitHub</a>
+        <a href="https://www.linkedin.com/in/rubinim/">LinkedIn</a>
+        <a id="cv" hidden>CV</a>
+      </nav>
+    </header>
+
+    <section class="experience" aria-labelledby="experience-title">
+      <h2 id="experience-title">Experience</h2>
+      <h3>Robotics Intern, Swiss Cobotics Competence Center (S3C)</h3>
+      <p class="context">July–December 2026</p>
+      <p>I developed a hand-teleoperation pipeline at S3C and helped deliver the Swiss Robotics Day demo for a project in collaboration with Sonceboz.</p>
+    </section>
+
+    <section id="work" aria-labelledby="work-title">
+      <h2 id="work-title">Projects</h2>
+
+      <article id="orca">
+        <div>
+          <h3>ORCA hand teleoperation</h3>
+          <p class="context">ETH Soft Robotics Lab</p>
+          <p>For my semester project, I designed and built an 11-joint hand exoskeleton and implemented its calibration and motion mapping. The video shows it controlling a robot hand.</p>
+          <p>In a separate two-hand setup, I built a 300 Hz C++ controller and measured 36 ms median end-to-end motion-tracking latency.</p>
+        </div>
+        <figure><div class="media portrait" data-media="orca"><div class="slot">Exoskeleton demo</div></div><figcaption>Wearable hand teleoperation</figcaption></figure>
+      </article>
+
+      <article id="odometry">
+        <div>
+          <h3>Visual odometry</h3>
+          <p class="context">ETH team project</p>
+          <p>Our Python pipeline estimates camera motion from video. I refactored the entry point so the pipeline could be run from the command line and its components imported separately.</p>
+          <a href="https://github.com/MatteoR1103/VO-Pipeline">Visual odometry code</a>
+        </div>
+        <figure><div class="media" data-media="odometry"><div class="slot">KITTI visualization</div></div><figcaption>Feature tracks and estimated trajectory on a KITTI sequence</figcaption></figure>
+      </article>
+
+      <article id="letyping">
+        <div>
+          <h3>LeTyping</h3>
+          <p class="context">ETH Robot Learning course</p>
+          <p>Our team programmed an SO-101 arm to type on a physical keyboard. I implemented next-key lookahead and separated the coordinate frames for camera tracking and key presses. We placed first out of nine teams.</p>
+          <a href="https://github.com/MatteoR1103/LeTyping">LeTyping code</a>
+        </div>
+        <figure><div class="media" data-media="letyping"><div class="slot">Typing demo</div></div><figcaption>The SO-101 typing on an unseen keyboard</figcaption></figure>
+      </article>
+    </section>
+
+    <section class="coursework" aria-labelledby="planning-title">
+      <h2 id="planning-title">Planning and Decision Making</h2>
+
+      <article id="multi-agent">
+        <div>
+          <h3>Multi-agent planning</h3>
+          <p class="context">ETH course project</p>
+          <p>I worked on planning routes for multiple robots to finish a shared pick-and-place task sooner, with collision avoidance during execution.</p>
+        </div>
+        <figure><div class="media square" data-media="multiAgent"><div class="slot">Multi-agent simulation</div></div></figure>
+      </article>
+
+      <article id="spaceship">
+        <div>
+          <h3>Spaceship planning</h3>
+          <p class="context">ETH course project</p>
+          <p>A spacecraft navigation simulation in an environment with multiple obstacles.</p>
+        </div>
+        <figure><div class="media square" data-media="spaceship"><div class="slot">Spaceship simulation</div></div></figure>
+      </article>
+    </section>
+  </main>
+</body>
+</html>
